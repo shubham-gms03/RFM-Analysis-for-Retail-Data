@@ -31,11 +31,7 @@ Repo “About” line (fits GitHub’s 350-character limit):
 
 Customer segmentation using RFM (Recency, Frequency, Monetary) analysis in Python. It scores customers on a 1 to 5 scale, sorts them into segments such as Champions, Loyal and At Risk, and compares spending by age group and marital status.
 
-README description:
 
- 
-
-markdown
 
 # Customer Segmentation using RFM Analysis
 
@@ -62,3 +58,13 @@ Segments customers by purchase behaviour using RFM (Recency, Frequency, Monetary
   - Total, average and median spend by age bracket
 
   - Spending patterns by marital status
+ 
+
+-- ** Key Findings** --
+
+. Segments (1,000 customers): Loyal Customers 542, Potential Loyalist 248, Champions 84, Others 77, At Risk 47, Lost 2.
+
+.  Top-spending age group: 30-45, with ₹63.65 lakh in total (273 customers); average spend is similar across all age groups (about ₹22,700 to ₹23,300).
+
+.  Action: Reward Loyal Customers and Champions to keep them, nudge Potential Loyalists to buy more often, and send win-back offers to At Risk customers
+
